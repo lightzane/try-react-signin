@@ -1,0 +1,16 @@
+/* @font-face {
+  font-family: InterVariable;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/fonts/InterVariable.woff2') format('woff2');
+} */
+
+:root {
+  /* prettier-ignore */
+  --default-font-feature-settings:
+    /* 'cv02', Open four */
+    'cv03', /* Open six */
+    'cv04', /* Open nine */
+    'cv11'; /* Single-story a */
+}
